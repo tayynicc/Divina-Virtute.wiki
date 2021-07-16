@@ -1,4 +1,4 @@
-# Welcome to the Divina Virtute wiki!
+# Welcome to Divina Virtute!
 A clone of Product Hunt except we are hunting for Gems, Crystals, and other precious rocks!
 
 ##  Technologies
