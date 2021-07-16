@@ -11,12 +11,18 @@
 - Users will be able to create, read, update and delete a personal profile page. 
 - users will be able to read other user's profiles. 
 
-- (Bonus) Upvotes
+- (Bonus) 
+Upvotes
 - Users will be able to view their voted on products when they click on the 'Upvotes' tab. 
 
 ## 3. Product Discussion
 - Users will be able to create, read, update and delete their own posts on any product.
-- Users will be able to read and vote on other user's discussion posts.
+- Users will be able to read other user's discussion posts.
+- Users will be able to reply to other user's discussion posts. 
+
+- (Bonus) 
+- Users will be able to vote on other user's discussion posts. 
+
 
 
 ## 4. Search 
@@ -33,7 +39,8 @@
 - Users will be able to Upvote products, this will affect the homepage product display order. 
 - Users will be able to view their voted on products on their personal profiles. 
 
-- FIND TAGS ( FOUND TOPICS )
+- Users will be able to search products grouped by tags
+- Users will be able to add, remove, update and delete tags on their own product listings that will be used in the search feature.
 
 ## 7. (Bonus) AWS Upload 
 
