@@ -1,0 +1,1 @@
+list of the tech utilized to accomplish project 
