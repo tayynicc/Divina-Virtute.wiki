@@ -11,7 +11,7 @@
 - Users will be able to create, read, update and delete a personal profile page. 
 - users will be able to read other user's profiles. 
 
-- (Bonus) 
+(Bonus) 
 Upvotes
 - Users will be able to view their voted on products when they click on the 'Upvotes' tab. 
 
@@ -20,7 +20,7 @@ Upvotes
 - Users will be able to read other user's discussion posts.
 - Users will be able to reply to other user's discussion posts. 
 
-- (Bonus) 
+(Bonus) 
 - Users will be able to vote on other user's discussion posts. 
 
 
