@@ -4,14 +4,11 @@
 | column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, PK |
-| username | string | not null |
-| email | string | not null, indexed, unique |
+| username | string | not null, unique|
+| email | string | not null, unique |
 | hashedPassword | string | not null |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
-
-**Indexes**
-__Users__ PK Yes, Unique Yes
 
 **Constraints**
 __username__ Unique(username)
@@ -41,6 +38,8 @@ __ownerId__ FK references Users(id)
 
 **Sequelize Associations**
 belongsTo(user)
+
+
 
 ## Reviews
 | column name | data type | details |
